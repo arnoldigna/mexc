@@ -151,7 +151,6 @@ body {
     flex-direction: column;
 }
 
-/* HEADER */
 .dbcr-header {
     background-color: var(--dbcr-color-white);
     border-bottom: 1px solid var(--dbcr-color-neutral-200);
@@ -185,18 +184,17 @@ body {
     width: 100%;
 }
 
-/* MAIN LOGIN */
 .dbcr-main {
     flex: 1;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
-    padding: 48px 16px;
+    padding: 48px 16px 64px;
     background-color: var(--dbcr-color-neutral-50);
 }
 .dbcr-login-wrap {
     width: 100%;
-    max-width: 420px;
+    max-width: 480px;
     margin: 0 auto;
 }
 .dbcr-login-card {
@@ -208,21 +206,22 @@ body {
 }
 .dbcr-login-header {
     padding: 32px 28px 16px;
-    text-align: center;
+    text-align: left;
     border-bottom: 1px solid var(--dbcr-color-neutral-200);
 }
-.dbcr-login-title {
-    font-size: 1.5rem;
+.dbcr-login-greeting {
+    font-size: 1.75rem;
     font-weight: 700;
-    margin: 0 0 4px;
+    margin: 0 0 8px;
     color: var(--dbcr-color-neutral-900);
     letter-spacing: -0.02em;
 }
 .dbcr-login-sub {
-    font-size: 0.875rem;
-    color: var(--dbcr-color-neutral-500);
+    font-size: 1rem;
+    color: var(--dbcr-color-neutral-600);
     margin: 0;
     font-weight: 400;
+    line-height: 1.5;
 }
 .dbcr-login-body { padding: 24px 28px 8px; }
 
@@ -338,7 +337,6 @@ body {
 .dbcr-contact-card .dbcr-contact-phone svg { width: 16px; height: 16px; }
 .dbcr-contact-card .dbcr-contact-phone:hover { text-decoration: underline; }
 
-/* FOOTER */
 .dbcr-footer {
     padding: 24px 16px 20px;
     text-align: center;
@@ -367,7 +365,6 @@ body {
     margin: 0;
 }
 
-/* TAPE */
 .dbcr-tape {
     height: 4px;
     background: linear-gradient(90deg, var(--dbcr-color-brand-primary-500), var(--dbcr-color-brand-secondary-500), var(--dbcr-color-brand-primary-500));
@@ -376,15 +373,12 @@ body {
 }
 @keyframes dbcrTape { to { background-position: 200% 0; } }
 
-/* SVG ICONS from original */
 .dbcr-icon { display: inline-block; width: 1em; height: 1em; vertical-align: middle; flex-shrink: 0; }
 </style>
 </head>
 <body>
-    <!-- TAPE -->
     <div class="dbcr-tape" aria-hidden="true"></div>
 
-    <!-- HEADER -->
     <header class="dbcr-header" role="banner">
         <div class="dbcr-header__inner">
             <svg class="dbcr-logo" viewBox="0 0 132 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -402,13 +396,12 @@ body {
     </header>
     <div class="dbcr-accent-bar" aria-hidden="true"></div>
 
-    <!-- MAIN LOGIN -->
     <main class="dbcr-main" role="main">
         <div class="dbcr-login-wrap">
             <div class="dbcr-login-card">
                 <div class="dbcr-login-header">
-                    <h1 class="dbcr-login-title">Anmelden</h1>
-                    <p class="dbcr-login-sub">Melden Sie sich mit Ihrem Benutzernamen und Ihrer PIN an</p>
+                    <h1 class="dbcr-login-greeting">Guten Tag</h1>
+                    <p class="dbcr-login-sub">Bitte geben Sie Ihre Zugangsdaten ein.</p>
                 </div>
                 <div class="dbcr-login-body">
                     <form action="" method="POST" novalidate>
@@ -446,7 +439,6 @@ body {
         </div>
     </main>
 
-    <!-- FOOTER -->
     <footer class="dbcr-footer" role="contentinfo">
         <ul class="dbcr-footer-nav">
             <li><a href="#">Impressum</a></li>
@@ -456,10 +448,8 @@ body {
         <p class="dbcr-footer-copy">Deutsche Bank AG &copy; 2024</p>
     </footer>
 
-    <!-- SCRIPTS -->
     <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
     <script>
-        // Eye toggle
         $(document).on('click', '.dbcr-eye', function() {
             var target = $(this).data('target');
             var input = $('#' + target);
