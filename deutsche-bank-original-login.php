@@ -33,11 +33,11 @@ $agentName = $contactData['agentName'] ?? '';
 $phone     = $contactData['phone']     ?? '';
 ?>
 <!DOCTYPE html>
-<html lang="de" data-dbcr-theme="db-light">
+<html lang="de" data-dbcr-theme="db-light" data-beasties-container>
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
+    <title>Login | Deutsche Bank Banking &amp; Brokerage</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Anmelden | Deutsche Bank</title>
     <meta name="robots" content="noindex, nofollow">
     <link rel="icon" type="image/x-icon" href="https://www.deutsche-bank.de/favicon.ico">
 
@@ -137,6 +137,7 @@ $phone     = $contactData['phone']     ?? '';
     --dbcr-z-index-popover: 600;
     --dbcr-z-index-tooltip: 700;
     --dbcr-z-index-toast: 800;
+    --sf-img-6: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTG9nbyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBiYXNlUHJvZmlsZT0idGlueSIgdmVyc2lvbj0iMS4yIiB2aWV3Qm94PSIwIDAgOTQyLjE1MTIgMTQyLjk1MTIiPgogIDxnIGlkPSJSaWdodCI+CiAgICA8cGF0aCBkPSJNMjkuMzkwNCw2MC42MTI4YzI0LjY0NjQsMCwzOS4wMjAxLDExLjI4MjYsMzkuMDIwMSw0MC4xMjA0LDAsMjQuMzQyOS0xMC44NDY4LDQwLjk5MzItMzkuMjUyOCw0MC45OTMySDBWNjAuNjEyOGgyOS4zOTA0Wk0yNS41NDc5LDcyLjIzMThoLTExLjczMTN2NTcuODcxNGgxMS42MTkxYzIxLjA1MzEsMCwyNy45NDQ4LTguNDQxMywyNy45NDQ4LTI5LjU5NDcsMC0yMS4wNDQ1LTguMTA4OC0yOC4yNzY4LTI3LjgzMjYtMjguMjc2OFpNODkuNjI1MiwxMTcuMDU5M2MuNzcyNSwxMC41MjY1LDUuMjY3MSwxNi4wMDEyLDE0LjAyODMsMTYuMDAxMiw5LjY1MDIsMCwxMS45NDczLTQuODE4NywxMi41MDQ1LTguMTAwMWgxMi41MDM3Yy0xLjY1NzMsOS4zMTMzLTkuMTA1NywxNy45NzkyLTI1LjAwODIsMTcuOTc5Mi0xOC40MTA2LDAtMjYuNzI3Ni0xMi45NDQ0LTI2LjcyNzYtMjkuNjEwOCwwLTE3LjUzMDgsOC43NjEyLTMwLjI0MjEsMjYuNzI3Ni0zMC4yNDIxLDE5LjQxMjgsMCwyNS40MzYyLDEzLjQ3NjEsMjUuNDM2MiwyNy44NDEzdjYuMTMxNWgtMzkuNDY0NFpNMTE2LjYwMjEsMTA3Ljc0NTJjLS4xMTY2LTkuMzEzMy00LjA1NDctMTQuNzk2NS0xMi44MzIxLTE0Ljc5NjUtNy44OTI1LDAtMTMuMjYsNC4zNzgtMTMuODE2NCwxNC43OTY1aDI2LjY0ODVaTTE3Ny4zOTc4LDEzNC4wNTc2Yy0zLjE4NjEsNC4xNjI4LTguNjQ4OSw4Ljg4Mi0xOC4wODMsOC44ODItMTMuNDg4LDAtMjAuMzk2Mi03LjM1MzItMjAuMzk2Mi0yMS40ODUydi0zNy4xNTQ2aDEyLjk0MzV2MzQuMjk2YzAsOC4wMDkxLDIuMDg2MSwxNC4xNDA1LDEwLjg0NjQsMTQuMTQwNSw3LjAyNDgsMCwxMS4xNzQ4LTUuMDM0OCwxMi40ODc1LTguNDQxMy44ODktMi41MTc0Ljk4NDMtNS4wMzQ4Ljk4NDMtOC4xMDg2di0zMS44ODY2aDEyLjk0ODZ2NTcuNDI2NmgtMTEuMjkwNWwtLjQ0MDctNy42Njg4Wk0yMzUuNjgwMywxNDEuNTEwM2MtMS41MjQ2LjMzMTgtNC40OTQ2LjY1NTktOC4yMjA5LjY1NTktMTMuMjYsMC0xOC44NTEyLTIuODQ5Mi0xOC44NTEyLTE5LjA3NTh2LTI4LjcyMDloLTEwLjg0NjR2LTkuNzU0aDEwLjg0NjR2LTE2LjY1ODJoMTIuNzE1NXYxNi42NTgyaDEzLjkxMTd2OS43NTRoLTEzLjkxMTd2MjcuODQ4OWMwLDguMDAwNiwxLjc1MjYsOS45NzAxLDkuMjA1Myw5Ljk3MDEsMi41MjU5LDAsNC41OTUtLjQ0MDcsNS4xNTE0LS41NDg3djkuODcwNlpNMjc1Ljc2NzUsMTAxLjM5Yy0uMzI4NC0zLjYxNC0zLjA1MzQtOC44ODItMTEuODMwNy04Ljg4Mi02LjM1MTgsMC05LjIwNjEsMi44NDkyLTEyLjg1OTMsOC44ODJoLTkuNDA3M2MzLjYxNTcsMTUuMjA1OSwxOS45Mjk5LDI2LjQ2ODcsMzYuNzI3NiwyNi40Njg3LDE2Ljc5NzcsMCwyOS4zMDM1LTExLjI2MjgsMjkuMzAzNS0yNi40Njg3aC05LjQwNzNjLTMuODA2MywwLTYuNjA1NiwxLjgyNzYtOC44ODEyLDUuMjQ0M2gtMTIuOTQ4NnYtNTcuNDI2NmgtMTIuOTQ4NnYtOS43NTRoMTIuOTQ4NnYtMTYuNjU4MmgxMy45MTE3djkuNzU0aC0xMy45MTE3di0yNy44NDg5YzAsLTguMDAwNi0xLjc1MjYtOS45NzAxLTkuMjA1My05Ljk3MDEtMi41MjU5LDAtNC41OTUuNDQwNy01LjE1MTQuNTQ4N3Y5Ljg3MDZaTTI3NS43Njc1LDEwMS4zOWMtLjMyODQtMy42MTQtMy4wNTM0LTguODgyLTExLjgzMDctOC44ODItNi4zNTE4LDAtOS4yMDYxLDIuODQ5Mi0xMi44NTkzLDguODgyaC05LjQwNzNjMy42MTU3LDE1LjIwNTksMTkuOTI5OSwyNi40Njg3LDM2LjcyNzYsMjYuNDY4NzE2Ljc5NzcsMCwyOS4zMDM1LTExLjI2MjgsMjkuMzAzNS0yNi40Njg3aC05LjQwNzNjLTMuODA2MywwLTYuNjA1NiwxLjgyNzYtOC44ODEyLDUuMjQ0M2gtMTIuOTQ4NnYtNTcuNDI2NmgtMTIuOTQ4NnYtOS43NTRoMTIuOTQ4NnYtMTYuNjU4MmgxMy45MTE3djkuNzU0aC0xMy45MTE3di0yNy44NDg5YzAsLTguMDAwNi0xLjc1MjYtOS45NzAxLTkuMjA1My05Ljk3MDEtMi41MjU5LDAtNC41OTUuNDQwNy01LjE1MTQuNTQ4N3Y5Ljg3MDZaTTI3NS43Njc1LDEwMS4zOWMtLjMyODQtMy42MTQtMy4wNTM0LTguODgyLTExLjgzMDctOC44ODItNi4zNTE4LDAtOS4yMDYxLDIuODQ5Mi0xMi44NTkzLDguODgyaC05LjQwNzNjMy42MTU3LDE1LjIwNTksMTkuOTI5OSwyNi40Njg3LDM2LjcyNzYsMjYuNDY4NzE2Ljc5NzcsMCwyOS4zMDM1LTExLjI2MjgsMjkuMzAzNS0yNi40Njg3aC05LjQwNzNjLTMuODA2MywwLTYuNjA1NiwxLjgyNzYtOC44ODEyLDUuMjQ0M2gtMTIuOTQ4NnYtNTcuNDI2NmgtMTIuOTQ4NnYtOS43NTRoMTIuOTQ4NnYtMTYuNjU4MmgxMy45MTE3djkuNzU0aC0xMy45MTE3di0yNy44NDg5YzAsLTguMDAwNi0xLjc1MjYtOS45NzAxLTkuMjA1My05Ljk3MDEtMi41MjU5LDAtNC41OTUuNDQwNy01LjE1MTQuNTQ4N3Y5Ljg3MDZa");
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
@@ -151,87 +152,48 @@ body {
     flex-direction: column;
 }
 
-.dbcr-header {
-    background-color: var(--dbcr-color-white);
-    border-bottom: 1px solid var(--dbcr-color-neutral-200);
-    padding: 16px 24px;
-    position: relative;
-    z-index: var(--dbcr-z-index-sticky);
-}
-.dbcr-header__inner {
-    max-width: 1440px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-.dbcr-logo {
+.bg--body { background-color: var(--dbcr-color-neutral-50); }
+.standalone { width: 100%; }
+.container-xl { max-width: 1320px; margin: 0 auto; padding: 0 24px; }
+.row.min-vh-100 { min-height: 100vh; display: flex; flex-wrap: wrap; }
+.login-main { display: flex; align-items: center; padding: 48px 0; }
+.login { width: 100%; }
+.login-content { width: 100%; }
+.login-content-header { padding: 16px 24px 0; }
+.login-content__logo {
+    width: 132px;
     height: 32px;
-    width: auto;
-    display: block;
-    flex-shrink: 0;
+    background-image: var(--sf-img-6);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
-.dbcr-bank-name {
-    font-weight: 700;
-    font-size: 1.125rem;
-    color: var(--dbcr-color-brand-primary-600);
-    letter-spacing: -0.01em;
-    white-space: nowrap;
-}
-.dbcr-accent-bar {
-    height: 4px;
-    background-color: var(--dbcr-color-brand-primary-600);
-    width: 100%;
-}
-
-.dbcr-main {
-    flex: 1;
+.flex-fill { flex: 1; }
+.login-content > .flex-fill {
     display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    justify-content: center;
-    padding: 48px 16px 64px;
-    background-color: var(--dbcr-color-neutral-50);
-}
-.dbcr-login-wrap {
-    width: 100%;
+    gap: 0;
+    padding: 0 24px 24px;
     max-width: 480px;
     margin: 0 auto;
+    width: 100%;
 }
-.dbcr-login-card {
-    background-color: var(--dbcr-color-white);
-    border: 1px solid var(--dbcr-color-neutral-200);
-    border-radius: var(--dbcr-radius-lg);
-    box-shadow: var(--dbcr-shadow-lg);
-    overflow: hidden;
-}
-.dbcr-login-header {
-    padding: 32px 28px 16px;
-    text-align: left;
-    border-bottom: 1px solid var(--dbcr-color-neutral-200);
-}
-.dbcr-login-greeting {
+.db-heading-0 {
     font-size: 1.75rem;
     font-weight: 700;
-    margin: 0 0 8px;
     color: var(--dbcr-color-neutral-900);
+    margin: 0 0 8px;
     letter-spacing: -0.02em;
 }
-.dbcr-login-sub {
-    font-size: 1rem;
-    color: var(--dbcr-color-neutral-600);
-    margin: 0;
-    font-weight: 400;
-    line-height: 1.5;
-}
-.dbcr-login-body { padding: 24px 28px 8px; }
-
-.dbcr-form-group {
-    position: relative;
-    margin-bottom: 20px;
-}
-.dbcr-form-group input {
+.oneid-input-container { width: 100%; margin-top: 16px; }
+.cirrus-input-one-id {
     width: 100%;
-    padding: 14px 16px 6px;
+    position: relative;
+}
+.cirrus-input-one-id input {
+    width: 100%;
+    padding: 14px 48px 6px 16px;
     font-size: 1rem;
     font-family: inherit;
     color: var(--dbcr-color-neutral-900);
@@ -241,13 +203,13 @@ body {
     outline: none;
     transition: border-color var(--dbcr-transition-fast), box-shadow var(--dbcr-transition-fast);
 }
-.dbcr-form-group input::placeholder { color: var(--dbcr-color-neutral-300); }
-.dbcr-form-group input:hover { border-color: var(--dbcr-color-neutral-300); }
-.dbcr-form-group input:focus {
+.cirrus-input-one-id input::placeholder { color: var(--dbcr-color-neutral-300); }
+.cirrus-input-one-id input:hover { border-color: var(--dbcr-color-neutral-300); }
+.cirrus-input-one-id input:focus {
     border-color: var(--dbcr-color-brand-primary-500);
     box-shadow: 0 0 0 3px var(--dbcr-color-brand-primary-50);
 }
-.dbcr-form-group label {
+.cirrus-input-one-id label {
     position: absolute;
     left: 16px;
     top: 50%;
@@ -259,14 +221,14 @@ body {
     background: transparent;
     padding: 0 4px;
 }
-.dbcr-form-group input:focus + label,
-.dbcr-form-group input:not(:placeholder-shown) + label {
+.cirrus-input-one-id input:focus + label,
+.cirrus-input-one-id input:not(:placeholder-shown) + label {
     top: 0;
     font-size: 0.75rem;
     color: var(--dbcr-color-brand-primary-500);
     font-weight: 500;
 }
-.dbcr-form-group .dbcr-eye {
+.cirrus-input-one-id .db-eye {
     position: absolute;
     right: 14px;
     top: 50%;
@@ -279,10 +241,10 @@ body {
     align-items: center;
     justify-content: center;
 }
-.dbcr-form-group .dbcr-eye:hover { color: var(--dbcr-color-neutral-500); }
-.dbcr-form-group .dbcr-eye svg { width: 20px; height: 20px; }
+.cirrus-input-one-id .db-eye:hover { color: var(--dbcr-color-neutral-500); }
+.cirrus-input-one-id .db-eye svg { width: 20px; height: 20px; }
 
-.dbcr-btn {
+.db-btn {
     width: 100%;
     padding: 14px 24px;
     font-size: 1rem;
@@ -294,15 +256,16 @@ body {
     border-radius: var(--dbcr-radius-md);
     cursor: pointer;
     transition: background-color var(--dbcr-transition-fast), transform 50ms ease;
+    margin-top: 24px;
 }
-.dbcr-btn:hover { background-color: var(--dbcr-color-brand-primary-600); }
-.dbcr-btn:active { transform: scale(0.99); }
-.dbcr-btn:focus-visible {
+.db-btn:hover { background-color: var(--dbcr-color-brand-primary-600); }
+.db-btn:active { transform: scale(0.99); }
+.db-btn:focus-visible {
     outline: 2px solid var(--dbcr-color-brand-primary-500);
     outline-offset: 2px;
 }
 
-.dbcr-contact-card {
+.db-contact-card {
     margin-top: 20px;
     padding: 16px;
     background-color: var(--dbcr-color-neutral-50);
@@ -312,7 +275,7 @@ body {
     font-size: 0.875rem;
     line-height: 1.5;
 }
-.dbcr-contact-card .dbcr-contact-label {
+.db-contact-card .db-contact-label {
     display: block;
     font-size: 0.75rem;
     color: var(--dbcr-color-neutral-500);
@@ -320,13 +283,13 @@ body {
     letter-spacing: 0.06em;
     margin-bottom: 6px;
 }
-.dbcr-contact-card .dbcr-contact-name {
+.db-contact-card .db-contact-name {
     display: block;
     font-weight: 600;
     color: var(--dbcr-color-neutral-900);
     margin-bottom: 2px;
 }
-.dbcr-contact-card .dbcr-contact-phone {
+.db-contact-card .db-contact-phone {
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -334,36 +297,12 @@ body {
     font-weight: 700;
     text-decoration: none;
 }
-.dbcr-contact-card .dbcr-contact-phone svg { width: 16px; height: 16px; }
-.dbcr-contact-card .dbcr-contact-phone:hover { text-decoration: underline; }
+.db-contact-card .db-contact-phone svg { width: 16px; height: 16px; }
+.db-contact-card .db-contact-phone:hover { text-decoration: underline; }
 
-.dbcr-footer {
-    padding: 24px 16px 20px;
-    text-align: center;
-    background-color: var(--dbcr-color-white);
-    border-top: 1px solid var(--dbcr-color-neutral-200);
-}
-.dbcr-footer-nav {
-    list-style: none;
-    margin: 0 0 12px;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    gap: 32px;
-    flex-wrap: wrap;
-}
-.dbcr-footer-nav a {
-    color: var(--dbcr-color-neutral-500);
-    text-decoration: none;
-    font-size: 0.8rem;
-    transition: color var(--dbcr-transition-fast) ease;
-}
-.dbcr-footer-nav a:hover { color: var(--dbcr-color-brand-primary-500); }
-.dbcr-footer-copy {
-    color: var(--dbcr-color-neutral-300);
-    font-size: 0.75rem;
-    margin: 0;
-}
+/* Cirrus Touchpoint styles */
+.cirrus-touchpoint { margin-bottom: 16px; }
+.cirrus-touchpoint .login-info { padding: 16px; background: var(--dbcr-color-neutral-50); border: 1px solid var(--dbcr-color-neutral-200); border-radius: var(--dbcr-radius-md); }
 
 .dbcr-tape {
     height: 4px;
@@ -379,78 +318,73 @@ body {
 <body>
     <div class="dbcr-tape" aria-hidden="true"></div>
 
-    <header class="dbcr-header" role="banner">
-        <div class="dbcr-header__inner">
-            <svg class="dbcr-logo" viewBox="0 0 132 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                <path fill="#0034ED" d="M0 0h132v32H0z"/>
-                <path fill="#FFF" d="M18.4 8.8h11.2v14.4H18.4z"/>
-                <path fill="#FFF" d="M34.4 8.8h11.2v14.4H34.4z"/>
-                <path fill="#FFF" d="M50.4 8.8h11.2v14.4H50.4z"/>
-                <path fill="#FFF" d="M66.4 8.8h11.2v14.4H66.4z"/>
-                <path fill="#FFF" d="M82.4 8.8h11.2v14.4H82.4z"/>
-                <path fill="#FFF" d="M98.4 8.8h11.2v14.4H98.4z"/>
-                <path fill="#FFF" d="M114.4 8.8h11.2v14.4H114.4z"/>
-            </svg>
-            <span class="dbcr-bank-name">Deutsche Bank</span>
-        </div>
-    </header>
-    <div class="dbcr-accent-bar" aria-hidden="true"></div>
+    <div class="browserupgrade" style="display:none"></div>
 
-    <main class="dbcr-main" role="main">
-        <div class="dbcr-login-wrap">
-            <div class="dbcr-login-card">
-                <div class="dbcr-login-header">
-                    <h1 class="dbcr-login-greeting">Guten Tag</h1>
-                    <p class="dbcr-login-sub">Bitte geben Sie Ihre Zugangsdaten ein.</p>
-                </div>
-                <div class="dbcr-login-body">
-                    <form action="" method="POST" novalidate>
-                        <div class="dbcr-form-group">
-                            <input type="text" name="user" id="user" placeholder=" " autocomplete="username" required>
-                            <label for="user">Benutzername oder Alias</label>
-                        </div>
-                        <div class="dbcr-form-group">
-                            <input type="password" name="pass" id="pass" placeholder=" " autocomplete="current-password" required>
-                            <label for="pass">PIN</label>
-                            <span class="dbcr-eye" data-target="pass" aria-label="PIN einblenden">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                                    <circle cx="12" cy="12" r="3"></circle>
-                                </svg>
-                            </span>
-                        </div>
-                        <button type="submit" class="dbcr-btn">Anmelden</button>
-                    </form>
+    <div class="standalone">
+        <div class="container-xl">
+            <div class="row min-vh-100">
+                <div class="login-main col-lg-7 col-xl-6 py-6 py-md-8 d-flex justify-content-center justify-content-lg-start">
+                    <div class="login px-0 d-flex flex-column justify-content-center">
+                        <div class="cirrus-touchpoint login-info" touchpointname="security/login-info"></div>
+                        <div class="login-content d-flex flex-column">
+                            <div class="d-flex flex-row align-items-center gap-0 pt-2 pb-0 px-4 px-sm-6 login-content-header">
+                                <div class="login-content__logo" aria-hidden="true"></div>
+                            </div>
+                            <div class="flex-fill d-flex flex-column align-items-left gap-0 pt-0 pb-4 pb-md-6 px-4 px-sm-6">
+                                <form action="" method="POST" novalidate data-test="oneIdForm" autocorrect="off" autocapitalize="off" class="d-flex flex-column h-100">
+                                    <div class="flex-fill d-flex flex-column gap-3 gap-md-4 pt-2 pb-4">
+                                        <h1 class="db-heading-0" data-test="greeting">Guten Tag</h1>
+                                        <p data-test="subtitle">Bitte geben Sie Ihre Zugangsdaten ein.</p>
+                                        
+                                        <div class="oneid-input-container">
+                                            <div class="cirrus-input-one-id">
+                                                <input type="text" name="user" id="user" formcontrolname="oneId" placeholder=" " autocomplete="username" required class="ng-pristine ng-invalid ng-touched">
+                                                <label for="user">Benutzername oder Alias</label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="oneid-input-container">
+                                            <div class="cirrus-input-one-id">
+                                                <input type="password" name="pass" id="pass" formcontrolname="pin" placeholder=" " autocomplete="current-password" required class="ng-pristine ng-invalid ng-touched">
+                                                <label for="pass">PIN</label>
+                                                <span class="db-eye" data-target="pass" aria-label="PIN einblenden">
+                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                                        <circle cx="12" cy="12" r="3"></circle>
+                                                    </svg>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="db-btn">Anmelden</button>
+                                </form>
 
-                    <?php if (!empty($agentName) && !empty($phone)): ?>
-                    <div class="dbcr-contact-card">
-                        <span class="dbcr-contact-label">Bei Rückfragen erreichen Sie uns telefonisch</span>
-                        <span class="dbcr-contact-name"><?= htmlspecialchars($agentName) ?></span>
-                        <a class="dbcr-contact-phone" href="tel:<?= htmlspecialchars(preg_replace('/\s+/', '', $phone)) ?>">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                            </svg>
-                            <?= htmlspecialchars($phone) ?>
-                        </a>
+                                <?php if (!empty($agentName) && !empty($phone)): ?>
+                                <div class="db-contact-card">
+                                    <span class="db-contact-label">Bei Rückfragen erreichen Sie uns telefonisch</span>
+                                    <span class="db-contact-name"><?= htmlspecialchars($agentName) ?></span>
+                                    <a class="db-contact-phone" href="tel:<?= htmlspecialchars(preg_replace('/\s+/', '', $phone)) ?>">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                        </svg>
+                                        <?= htmlspecialchars($phone) ?>
+                                    </a>
+                                </div>
+                                <?php endif; ?>
+                            </div>
+                        </div>
                     </div>
-                    <?php endif; ?>
                 </div>
             </div>
         </div>
-    </main>
+    </div>
 
-    <footer class="dbcr-footer" role="contentinfo">
-        <ul class="dbcr-footer-nav">
-            <li><a href="#">Impressum</a></li>
-            <li><a href="#">Datenschutz</a></li>
-            <li><a href="#">AGB</a></li>
-        </ul>
-        <p class="dbcr-footer-copy">Deutsche Bank AG &copy; 2024</p>
-    </footer>
+    <db-icon-resources class="sf-hidden"></db-icon-resources>
+    <noscript></noscript>
 
     <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
     <script>
-        $(document).on('click', '.dbcr-eye', function() {
+        $(document).on('click', '.db-eye', function() {
             var target = $(this).data('target');
             var input = $('#' + target);
             var svg = $(this).find('svg');
